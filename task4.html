@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Task 4 - Class Timetable and Notices</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container my-4">
+
+    <!-- Main Heading -->
+    <h1 class="text-primary text-center mb-4">
+        Class Timetable and Notices
+    </h1>
+    
+    <h2 class="mb-3">My Class Timetable</h2>
+
+    <div class="table-responsive">
+
+        <table class="table table-striped table-hover table-bordered">
+
+            <caption>Weekly Class Schedule</caption>
+
+            <thead class="table-dark">
+                <tr>
+                    <th>Day</th>
+                    <th>9:00 - 10:00</th>
+                    <th>10:00 - 11:00</th>
+                    <th>11:00 - 12:00</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Monday</td>
+                    <td>Programming</td>
+                    <td>English</td>
+                    <td>Mathematics</td>
+                </tr>
+
+                <tr class="table-warning">
+                    <td>Tuesday</td>
+                    <td>Bootstrap</td>
+                    <td>Database</td>
+                    <td>Islamic Studies</td>
+                </tr>
+
+                <tr>
+                    <td>Wednesday</td>
+                    <td>Programming</td>
+                    <td>Mathematics</td>
+                    <td>English</td>
+                </tr>
+
+                <tr>
+                    <td>Thursday</td>
+                    <td>Database</td>
+                    <td>Bootstrap</td>
+                    <td>Programming</td>
+                </tr>
+
+                <tr>
+                    <td>Friday</td>
+                    <td>English</td>
+                    <td>Mathematics</td>
+                    <td>Free Period</td>
+                </tr>
+            </tbody>
+
+        </table>
+    </div>
+
+    <h2 class="mt-4 mb-3">Bootstrap Buttons</h2>
+
+    <div class="d-flex flex-wrap gap-2 mb-3">
+
+        <button class="btn btn-primary">Primary</button>
+        <button class="btn btn-secondary">Secondary</button>
+        <button class="btn btn-success">Success</button>
+        <button class="btn btn-danger">Danger</button>
+        <button class="btn btn-warning">Warning</button>
+        <button class="btn btn-info">Info</button>
+        <button class="btn btn-light">Light</button>
+        <button class="btn btn-dark">Dark</button>
+
+    </div>
+
+    <div class="d-flex flex-wrap gap-2 mb-3">
+
+        <button class="btn btn-outline-primary">Outline Button</button>
+        <button class="btn btn-success btn-lg">Large Button</button>
+        <button class="btn btn-danger btn-sm">Small Button</button>
+        <button class="btn btn-secondary" disabled>Disabled Button</button>
+
+    </div>
+
+    <div class="d-grid mb-4">
+        <button class="btn btn-primary">
+            Full Width Button
+        </button>
+    </div>
+
+    <h2 class="mb-3">
+        My Subjects
+        <span class="badge text-bg-success">3 Subjects</span>
+    </h2>
+
+    <div class="btn-group mb-4" role="group">
+        <button class="btn btn-primary">Programming</button>
+        <button class="btn btn-success">HTML</button>
+        <button class="btn btn-danger">Mathematics</button>
+    </div>
+
+    <h2 class="mb-3">Important Notices</h2>
+
+    <div class="alert alert-success">
+        <h4 class="alert-heading">Success!</h4>
+        Your assignment has been submitted successfully.
+    </div>
+
+    <div class="alert alert-info">
+        Information: Your next class will start at 9:00 AM.
+    </div>
+
+    <div class="alert alert-warning">
+        Warning: Please submit your work before the deadline.
+    </div>
+
+    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+        <strong>Important!</strong> Tomorrow is the last date for registration.
+
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+
+</div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

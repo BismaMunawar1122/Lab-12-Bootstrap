@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light"></html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Task2 About ME</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+    
+<div class="container my-4">
+
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h1 class="display-4 text-primary">About Me</h1>
+        <button id="toggle" class="btn btn-outline-secondary">
+            Switch Theme
+        </button>
+    </div>
+
+    <p class="lead">
+        Hello! My name is Bisma. I am a university student
+        and I enjoy learning HTML.
+    </p>
+
+    <h2>My Introduction</h2>
+    <h3>My Education</h3>
+    <h3 class="h5">My Interests</h3>
+    <h4>My Goals</h4>
+    <h5>My Skills</h5>
+
+    <p class="text-center">I am learning Bootstrap.</p>
+    <p class="text-uppercase">I love learning new things.</p>
+    <p class="fw-bold">I am a hardworking student.</p>
+    <p class="fst-italic">Practice makes a person perfect.</p>
+    <p class="fs-5">This is a large text.</p>
+    <p class="text-decoration-underline">My favorite subject is Mathematics.</p>
+    <p class="text-decoration-line-through">Old information</p>
+    <p class="font-monospace">HTML and CSS Learning</p>
+    <p class="text-truncate w-50">
+        This is a long paragraph to demonstrate text truncate utility.
+    </p>
+
+    <p>
+        I enjoy <mark>learning</mark> new things.
+        <small>This is small text.</small>
+        <del>Old text</del>
+    </p>
+
+    <blockquote class="blockquote">
+        <p>Believe in yourself and keep working hard.</p>
+        <footer class="blockquote-footer">
+            My Favorite Quote
+        </footer>
+    </blockquote>
+
+    <h3>My Skills</h3>
+    <ul class="list-unstyled">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Bootstrap</li>
+    </ul>
+
+    <h3>My Hobbies</h3>
+    <ul class="list-inline">
+        <li class="list-inline-item">Reading</li>
+        <li class="list-inline-item">playing Badminton</li>
+        <li class="list-inline-item">Traveling</li>
+    </ul>
+
+    <h3>Bootstrap Colors</h3>
+    <div class="row g-3 mb-4">
+        <div class="col-6 col-md-3"><div class="p-3 bg-primary text-white">Primary</div></div>
+        <div class="col-6 col-md-3"><div class="p-3 bg-secondary text-white">Secondary</div></div>
+        <div class="col-6 col-md-3"><div class="p-3 bg-success text-white">Success</div></div>
+        <div class="col-6 col-md-3"><div class="p-3 bg-danger text-white">Danger</div></div>
+        <div class="col-6 col-md-3"><div class="p-3 bg-warning text-dark">Warning</div></div>
+        <div class="col-6 col-md-3"><div class="p-3 bg-info text-dark">Info</div></div>
+        <div class="col-6 col-md-3"><div class="p-3 bg-light text-dark border">Light</div></div>
+        <div class="col-6 col-md-3"><div class="p-3 bg-dark text-white">Dark</div></div>
+    </div>
+
+    <div class="p-3 mb-3 text-bg-success">
+        This is a success color box.
+    </div>
+
+    <div class="p-3 mb-3 bg-primary-subtle text-primary-emphasis">
+        This is a primary subtle color box.
+    </div>
+
+</div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+document.getElementById('toggle').addEventListener('click', function () {
+    const html = document.documentElement;
+    const now = html.getAttribute('data-bs-theme');
+    html.setAttribute('data-bs-theme', now === 'dark' ? 'light' : 'dark');
+});
+</script>
+</body>
+</html>
